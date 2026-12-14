@@ -1,0 +1,101 @@
+{
+  "base": "p2",
+  "model": "rf",
+  "n_features": 87,
+  "cuts": {
+    "train": 0.46000000000000013,
+    "val": 0.49000000000000016
+  },
+  "results": [
+    {
+      "segment": "train",
+      "trades": 162,
+      "hit_rate": 0.5864197530864198,
+      "avg_R": 0.18731310114747177,
+      "total_ret": 0.16021503208682009,
+      "max_dd": -0.027469541610437635,
+      "sharpe_ann": 2.0263489821292615,
+      "final_equity": 5801.0751604341,
+      "long": 135,
+      "short": 27,
+      "mean_mult": 1.0610538006947945,
+      "approved": 375,
+      "candidates": 421
+    },
+    {
+      "segment": "train_nofilter",
+      "trades": 180,
+      "hit_rate": 0.55,
+      "avg_R": 0.0889081848290866,
+      "total_ret": 0.07239197824983656,
+      "max_dd": -0.03651211157703356,
+      "sharpe_ann": 0.9310298976560051,
+      "final_equity": 5361.959891249183,
+      "long": 147,
+      "short": 33,
+      "mean_mult": 1.028312506801287,
+      "approved": 421,
+      "candidates": 421
+    },
+    {
+      "segment": "test",
+      "trades": 64,
+      "hit_rate": 0.5625,
+      "avg_R": 0.2536358386321702,
+      "total_ret": 0.09600679447552563,
+      "max_dd": -0.03184518335302842,
+      "sharpe_ann": 2.873062370387147,
+      "final_equity": 5480.033972377628,
+      "long": 29,
+      "short": 35,
+      "mean_mult": 1.0783290596238375,
+      "approved": 142,
+      "candidates": 154
+    },
+    {
+      "segment": "test_nofilter",
+      "trades": 69,
+      "hit_rate": 0.5797101449275363,
+      "avg_R": 0.23536100148395306,
+      "total_ret": 0.09553419515596784,
+      "max_dd": -0.033949055043785176,
+      "sharpe_ann": 2.899462234947403,
+      "final_equity": 5477.670975779839,
+      "long": 30,
+      "short": 39,
+      "mean_mult": 1.072622996533967,
+      "approved": 154,
+      "candidates": 154
+    },
+    {
+      "segment": "val",
+      "trades": 25,
+      "hit_rate": 0.4,
+      "avg_R": -0.006501803658555492,
+      "total_ret": -0.00179674236500027,
+      "max_dd": -0.02729143809793498,
+      "sharpe_ann": -0.14173069679574787,
+      "final_equity": 4991.016288174998,
+      "long": 6,
+      "short": 19,
+      "mean_mult": 1.0087328498618446,
+      "approved": 51,
+      "candidates": 51
+    },
+    {
+      "segment": "val_nofilter",
+      "trades": 25,
+      "hit_rate": 0.4,
+      "avg_R": -0.006501803658555492,
+      "total_ret": -0.00179674236500027,
+      "max_dd": -0.02729143809793498,
+      "sharpe_ann": -0.14173069679574787,
+      "final_equity": 4991.016288174998,
+      "long": 6,
+      "short": 19,
+      "mean_mult": 1.0087328498618446,
+      "approved": 51,
+      "candidates": 51
+    }
+  ]
+}

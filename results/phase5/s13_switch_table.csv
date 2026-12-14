@@ -1,0 +1,5 @@
+state,trade,train_days,H1_train,RL_train,H4_train,HMM_train,later_days,H1_later,RL_later,H4_later,HMM_later
+hiVol|choppy,H1,73,2.26,0.49,-4.14,-1.0,63,3.45,-5.4,0.3,1.34
+hiVol|trending,HMM,60,0.6,1.39,1.31,8.06,49,1.61,-0.24,-2.12,-2.56
+loVol|choppy,RL,22,-0.09,1.52,-2.2,-4.56,16,3.3,-3.79,3.15,1.43
+loVol|trending,RL,52,2.57,5.32,4.43,-2.82,11,3.0,-0.49,-0.85,-7.61

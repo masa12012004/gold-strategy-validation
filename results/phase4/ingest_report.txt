@@ -1,0 +1,64 @@
+================================================================
+Phase 1 mega ingest — XAUUSD (M1 + BID ticks + ASK ticks)
+================================================================
+Source timezone  : US/Eastern
+Date range       : 2025-01-01 18:00:00-05:00  ->  2026-10-30 15:58:00-04:00
+Rows (minutes)   : 648,151
+Trading days     : 570
+
+--- Coverage of tick features on the M1 grid ---
+  minutes with bid OHLC  :   648,151  (100.00%)
+  minutes with ask OHLC  :   648,151  (100.00%)
+  minutes with spread    :   648,151  (100.00%)
+
+--- Spread (USD per oz, on bars that have ticks on both sides) ---
+count    648151.0000
+mean          0.6623
+std           0.2519
+min           0.0601
+25%           0.5483
+50%           0.6101
+75%           0.7202
+max          14.4648
+
+spread_close_bps (p50 / p95 / p99) : 1.62 / 2.49 / 3.71  bps
+
+--- Mid close ---
+count    648151.00
+mean       3923.55
+std         681.83
+min        2616.96
+25%        3334.77
+50%        4061.92
+75%        4433.77
+max        5593.41
+
+--- 1-min log return (mid) ---
+count    648150.000000
+mean          0.000001
+std           0.000414
+min          -0.021766
+25%          -0.000160
+50%           0.000001
+75%           0.000164
+max           0.014364
+  |ret| > 1%: 20
+  |ret| > 2%: 1
+
+--- Bars per session ---
+session
+ny        249536
+asia      226314
+london    169902
+off         2399
+
+--- Tick counts per minute (summary) ---
+       bid_ticks  ask_ticks
+count   648151.0   648151.0
+mean        48.5       48.5
+std         11.7       11.7
+min          1.0        1.0
+25%         42.0       42.0
+50%         52.0       52.0
+75%         58.0       58.0
+max        130.0      130.0
